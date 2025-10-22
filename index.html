@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <div class="shadow-3xl"></div>
+    <h4>
+    <title>Profil Sederhana</title>
+    </h4>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-300 min-h-screen flex items-center justify-center">
+    <div class="bg-violet-100 p-8 rounded-3xl shadow-2xl max-w-md w-full">
+        
+        <div class="flex flex-col items-center mb-6 ">
+            <img src="WhatsApp Image 2025-10-22 at 11.41.19 (1).jpeg" alt="Foto Profil" class="w-32 h-32 rounded-full border-4 border- mb-4">
+            <h2 class="text-2xl font-semibold text-gray-700">Muhammad Nazril Syahir Alqodhir</h2>
+            <p class="text-gray-600 text-center mt-2">
+                <strong>Umur:</strong> 17<br>
+                <strong>Pekerjaan:</strong> pelajar<br>
+                <strong>Lokasi:</strong> Jakarta Selatan, Indonesia
+            </p>
+            <p class="text-gray-500 text-center mt-4">
+                Saya adalah seorang pengembang web yang suka belajar teknologi baru dan membangun aplikasi yang berguna. Hobiku adalah bermain musik dan traveling.
+            </p>
+        </div>
+        
+        <div class="text-center mb-4">
+            <button id="toggle-btn" class="bg-violet-500 hover:bg-blue-800 text-white font-bold py-2 px-4 rounded transition duration-300">
+                Lihat Selengkapnya
+            </button>
+        </div>
+        
+        <div id="more-info" class="hidden text-center text-gray-600">
+            <h3 class="text-xl font-semibold mb-2">Informasi Tambahan</h3>
+            <p><strong>Pengalaman Kerja:</strong>mengembangkan profil sederhana menggunakan html, css, javascript.</p>
+            <p><strong>Pendidikan:</strong>SMK Media Informatika</p>
+            <p><strong>Keahlian:</strong>menganalisa suatu masalah dengan cepat dan akurat, memiliki komunikasi yang bagus, dan dapat bekerja sama dalam tim.</p>
+            <p><strong>Hobi:</strong> Bermain game, hiking, dan mendengarkan musik.</p>
+        </div>
+    </div>
+
+    <script>
+        const toggleBtn = document.getElementById('toggle-btn');
+        const moreInfo = document.getElementById('more-info');
+
+        toggleBtn.addEventListener('click', () => {
+            if (moreInfo.classList.contains('hidden')) {
+                moreInfo.classList.remove('hidden');
+                toggleBtn.textContent = 'Sembunyikan';
+            } else {
+                moreInfo.classList.add('hidden');
+                toggleBtn.textContent = 'Lihat Selengkapnya';
+            }
+        });
+    </script>
+</body>
+</html>
